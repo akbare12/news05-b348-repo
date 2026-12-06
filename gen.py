@@ -185,7 +185,7 @@ heroes = [
      "1.15M voters, 7 candidates, marbles in drums test whether "
      "incumbency can be beaten at the ballot box.",
      "WHY: the marble count is hard to rig quietly.",
-     "WIRE REPORTS", "CONFIRMED", "ballot", (128, 186, 174)),
+     "WIRE REPORTS", "CONFIRMED", "ballot", (36, 96, 92)),
     (2, "UNITED STATES · MILITARY JUSTICE", "Fort Hood: firing squad set for 1pm CST",
      "Scheduled today: first US military execution since 1961; "
      "13 killed in 2009. Not yet carried out.",
@@ -278,7 +278,7 @@ also = [
     (30, "Sarov: radiation reported normal", "WIRE", "REPORTED"),
     (31, "Fort Hood: 13 killed in 2009", "OFFICIALS", "DETAIL"),
 ]
-d.rounded_rectangle([12, 660, 506, 946], 8, fill=(74, 36, 84))
+d.rounded_rectangle([12, 660, 506, 946], 8, fill=(30, 18, 38))
 text(24, 668, "ALSO TODAY — 14–31", F(BOLD, 14), GOLD)
 text(494, 670, "detail + developing", F(SANS, 10), (214, 196, 220), "ra")
 for i, (n, head, src, status) in enumerate(also):
@@ -292,7 +292,7 @@ for i, (n, head, src, status) in enumerate(also):
 
 # ---- world map with numbered pins (bottom-right) ----
 mx, my, mw, mh = 514, 660, 498, 286
-d.rounded_rectangle([mx, my, mx + mw, my + mh], 8, fill=(168, 200, 214), outline=(140, 170, 186))
+d.rounded_rectangle([mx, my, mx + mw, my + mh], 8, fill=(232, 240, 244), outline=(180, 196, 206))
 text(mx + 12, my + 8, "WHERE IT HAPPENED — pins = story numbers", F(BOLD, 12), PLUM)
 # rough continents as polygons in a 470x210 box
 ox, oy, ow, oh = mx + 14, my + 34, 470, 208
