@@ -190,7 +190,7 @@ heroes = [
      "Scheduled today: first US military execution since 1961; "
      "13 killed in 2009. Not yet carried out.",
      "WHY: a 65-year pause ends, if it proceeds.",
-     "OFFICIALS", "SCHEDULED", "fort", (96, 116, 150)),
+     "OFFICIALS", "SCHEDULED", "fort", (196, 206, 224)),
     (3, "EUROPE · WAR", "Russian barrage hits Kyiv and Kaniv overnight",
      "123 drones, 25 cruise missiles, 4 killed; all-day power "
      "cuts. A hit on the Kaniv dam is claimed.",
@@ -317,12 +317,12 @@ text(mx + 12, my + mh - 11, "8 Bitcoin (global) · 9 Ukraine · 10 Doha · 11 Fu
      F(BOLD, 9), (70, 80, 96))
 
 # ---- DATE CHECK (2 lines) + footer ----
-d.rounded_rectangle([12, 952, 1012, 986], 6, fill=(255, 244, 214), outline=GOLD)
-text(24, 956, "DATE CHECK:", F(BOLD, 11), RED)
+d.rounded_rectangle([12, 952, 1012, 986], 6, fill=(44, 26, 54), outline=GOLD)
+text(24, 956, "DATE CHECK:", F(BOLD, 11), GOLD)
 text(24, 970, "Bolton's 6 months, US jobs −6,000 and Tunisia's 23 migrant deaths were 4 Dec finals — left out of today's leads.",
-     F(SANS, 11), INK)
-text(1000, 956, "5 DEC ONLY", F(BOLD, 11), PLUM2, "ra")
-text(1000, 970, "Hormuz cause + Kaniv dam = CLAIM.", F(BOLD, 11), RED, "ra")
+     F(SANS, 11), (246, 240, 248))
+text(1000, 956, "5 DEC ONLY", F(BOLD, 11), GOLD, "ra")
+text(1000, 970, "Hormuz cause + Kaniv dam = CLAIM.", F(BOLD, 11), (255, 170, 170), "ra")
 d.rectangle([0, 992, W, H], fill=PLUM)
 text(16, 1000, "Sources: wire reports · officials · market data  |  Pills: CONFIRMED / REPORTED / CLAIM / SCHEDULED",
      F(BOLD, 11), (246, 238, 248))
